@@ -41,8 +41,8 @@
   "main": "enigma.js",
   "devDependencies": {
     "@vitest/coverage-v8": "4.1.12",
-    "@babel/core": "7.29.13",
-    "@babel/plugin-transform-modules-commonjs": "7.29.14",
+    "@babel/core": "7.29.16",
+    "@babel/plugin-transform-modules-commonjs": "7.29.16",
     "@babel/preset-env": "7.29.14",
     "@rollup/plugin-babel": "7.1.0",
     "@rollup/plugin-commonjs": "29.0.3",
