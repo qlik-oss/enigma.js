@@ -40,7 +40,7 @@
   ],
   "main": "enigma.js",
   "devDependencies": {
-    "@vitest/coverage-v8": "4.1.12",
+    "@vitest/coverage-v8": "5.1.2",
     "@babel/core": "7.29.16",
     "@babel/plugin-transform-modules-commonjs": "7.29.16",
     "@babel/preset-env": "7.29.14",
@@ -68,7 +68,7 @@
     "rollup-plugin-license": "3.7.2",
     "sinon": "22.1.0",
     "sinon-chai": "4.0.1",
-    "vitest": "4.1.12",
+    "vitest": "5.1.2",
     "ws": "8.23.0"
   },
   "packageManager": "pnpm@11.29.0"
