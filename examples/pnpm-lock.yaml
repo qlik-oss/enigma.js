@@ -18,8 +18,8 @@ importers:
         specifier: ^9.0.3
         version: 9.0.3
       ws:
-        specifier: ^8.21.2
-        version: 8.21.2
+        specifier: ^8.23.0
+        version: 8.23.0
 
 packages:
 
@@ -185,8 +185,8 @@ packages:
     engines: {node: '>=10'}
     hasBin: true
 
-  ws@8.21.2:
-    resolution: {integrity: sha512-54dMVAo4WIe6SKy3vBgN+9bJZqqQ8IMRevAkOLQALhi49qkkQDQfWdAZ8KQlXiEabw88ARXXdUrlvtbKQX+aKw==}
+  ws@8.23.0:
+    resolution: {integrity: sha512-wCkmX8QMOrKjgO8HW2WyDbTSGeqkocxgDzS9iR79rEAexty6/2qzilx3Ag8Tqf9ykop3irLKle0MtVn5qjVnoQ==}
     engines: {node: '>=10.0.0'}
     peerDependencies:
       bufferutil: ^4.0.1
@@ -366,4 +366,4 @@ snapshots:
 
   semver@7.8.5: {}
 
-  ws@8.21.2: {}
+  ws@8.23.0: {}
