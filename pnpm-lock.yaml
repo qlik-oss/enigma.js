@@ -198,8 +198,8 @@ importers:
         specifier: 7.2.1
         version: 7.2.1(@babel/core@7.29.19(supports-color@7.2.0))(rollup@4.70.0)(supports-color@7.2.0)
       '@rollup/plugin-commonjs':
-        specifier: 29.1.0
-        version: 29.1.0(rollup@4.70.0)
+        specifier: 29.1.2
+        version: 29.1.2(rollup@4.70.0)
       '@rollup/plugin-node-resolve':
         specifier: 16.0.3
         version: 16.0.3(rollup@4.70.0)
@@ -979,8 +979,8 @@ packages:
       rollup:
         optional: true
 
-  '@rollup/plugin-commonjs@29.1.0':
-    resolution: {integrity: sha512-JgYUVs1MX2AtgeaksP4y0wWhc6mVjbGLWElxwycF2uspybSU2Souhsk8FprnhiAdLONVDq6qn9g9vJu6T9g+dw==}
+  '@rollup/plugin-commonjs@29.1.2':
+    resolution: {integrity: sha512-O2DAV5xoOIL2hufphHYOF0rvp08TE3EJ0sxSlBBU1Phmz1t6i6yMVkGEKrH3Yni/6Yu7T/qBkcmD0MWhVb2Kbg==}
     engines: {node: '>=16.0.0 || 14 >= 14.17'}
     peerDependencies:
       rollup: ^2.68.0||^3.0.0||^4.0.0||^5.0.0
@@ -3719,7 +3719,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@rollup/plugin-commonjs@29.1.0(rollup@4.70.0)':
+  '@rollup/plugin-commonjs@29.1.2(rollup@4.70.0)':
     dependencies:
       '@rollup/pluginutils': 5.6.1(rollup@4.70.0)
       commondir: 1.0.1
