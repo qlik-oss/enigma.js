@@ -69,7 +69,7 @@
     "sinon": "22.1.0",
     "sinon-chai": "4.0.1",
     "vitest": "5.1.2",
-    "ws": "8.23.1"
+    "ws": "8.23.2"
   },
   "packageManager": "pnpm@12.28.0"
 }
