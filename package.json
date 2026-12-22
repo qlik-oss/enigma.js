@@ -46,7 +46,7 @@
     "@babel/preset-env": "7.29.17",
     "@rollup/plugin-babel": "7.2.1",
     "@rollup/plugin-commonjs": "29.1.2",
-    "@rollup/plugin-node-resolve": "16.0.3",
+    "@rollup/plugin-node-resolve": "16.1.0",
     "@rollup/plugin-terser": "1.1.0",
     "@scriptappy/cli": "0.10.6",
     "@scriptappy/from-jsdoc": "0.19.6",
