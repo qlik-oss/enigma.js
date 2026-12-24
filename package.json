@@ -71,5 +71,5 @@
     "vitest": "5.1.2",
     "ws": "8.23.3"
   },
-  "packageManager": "pnpm@12.29.0"
+  "packageManager": "pnpm@12.30.0"
 }
