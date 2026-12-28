@@ -63,7 +63,7 @@
     "jsdoc": "4.0.5",
     "node-event-emitter": "0.0.1",
     "querystring": "0.2.1",
-    "rimraf": "6.1.5",
+    "rimraf": "6.1.6",
     "rollup": "4.71.1",
     "rollup-plugin-license": "3.8.0",
     "sinon": "22.1.0",
